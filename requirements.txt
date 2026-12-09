@@ -1,0 +1,6 @@
+pymupdf
+sentence-transformers
+numpy
+python-dotenv
+groq
+jupyter
